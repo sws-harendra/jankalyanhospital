@@ -65,7 +65,7 @@ jankalyanhospital/
 
    DB_CONNECTION=mysql
    DB_HOST=127.0.0.1
-   DB_PORT=3307        # Use 3306 on standard MySQL setups
+   DB_PORT=3310        # Use 3306 on standard MySQL setups
    DB_DATABASE=jankalyanhospital
    DB_USERNAME=root
    DB_PASSWORD=
